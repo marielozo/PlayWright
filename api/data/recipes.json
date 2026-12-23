@@ -1,0 +1,7 @@
+[
+  { "caso": "primer receta", "id": 1, "status": 200, "title": "Classic Margherita Pizza" },
+  { "caso": "segunda receta", "id": 2, "status": 200, "title": "Vegetarian Stir-Fry" },
+  { "caso": "última receta", "id": 50, "status": 200, "title": "Pineapple Coconut Smoothie" },
+  { "caso": "después del último", "id": 51, "status": 404 },
+  { "caso": "receta inexistente", "id": 9999, "status": 404 }
+]

@@ -1,0 +1,12 @@
+{
+  "productos": [
+    "Sauce Labs Backpack",
+    "Sauce Labs Bike Light"
+  ],
+  "checkout": {
+    "nombre": "Juan",
+    "apellido": "Perez",
+    "codigoPostal": "1234 5"
+  },
+  "mensajeCompra": "Thank you for your order!"
+}

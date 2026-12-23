@@ -1,0 +1,23 @@
+[
+    {
+        "caso": "sin nombre",
+        "firstName": "",
+        "lastName": "Perez",
+        "postalCode": "15001",
+        "error": "Error: First Name is required"
+    },
+    {
+        "caso": "sin apellido",
+        "firstName": "Juan",
+        "lastName": "",
+        "postalCode": "15001",
+        "error": "Error: Last Name is required"
+    },
+    {
+        "caso": "sin código postal",
+        "firstName": "Juan",
+        "lastName": "Perez",
+        "postalCode": "",
+        "error": "Error: Postal Code is required"
+    }
+]
